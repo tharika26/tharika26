@@ -51,7 +51,7 @@ text{font-family:J,monospace}
 const GL = Object.fromEntries('A0E11111F111111 B1E11111E11111E C0E11101010110E D1E11111111111E E1F10101E10101F F1F10101E101010 G0E11101711110F H1111111F111111 I0E04040404040E J0702020202120C K11121418141211 L1010101010101F M111B1515111111 N11111915131111 O0E11111111110E P1E11111E101010 Q0E11111115120D R1E11111E141211 S0F10100E01011E T1F040404040404 U1111111111110E V11111111110A04 W1111111515150A X11110A040A1111 Y1111110A040404 Z1F01020408101F'.split(' ').map(s => [s[0], s.slice(1).match(/../g).map(h => parseInt(h, 16))]));
 
 let face = null;
-const photo = here('/profile/Avatar.png');
+const photo = here('./Avatar.png');
 if (fs.existsSync(photo)) face = await sharp(fs.readFileSync(photo)).rotate().resize(40, 40, { fit: 'cover', position: 'attention' }).flatten({ background: '#fff' }).greyscale().raw().toBuffer({ resolveWithObject: true });
 
 function header(t, dark) {
