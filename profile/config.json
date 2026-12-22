@@ -1,0 +1,21 @@
+{
+  "username": "tharika26",
+  "name": "THARIKA",
+  "role": "Frontend Developer & Creative Technologist",
+  "location": "Your city, India",
+  "accent": "#E1141A",
+  "about": [
+    {"msg": "Building an ML project with a pretrained model", "date": "today"},
+    {"msg": "Learning Python and machine learning", "date": "this week"},
+    {"msg": "Built my portfolio website", "date": "2026"},
+    {"msg": "Wrote my first line of code", "date": "2024"}
+  ],
+  "stack": ["HTML5", "CSS", "JavaScript", "Python", "Git", "GitHub"],
+  "projects": [],
+  "links": {
+    "github": "https://github.com/tharika26",
+    "portfolio": "https://tharika-portfolio-22.vercel.app/",
+    "linkedin": "https://www.linkedin.com/in/tharika-g-921390391/",
+    "email": "tharikag213@gmail.com"
+  }
+}
