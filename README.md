@@ -18,10 +18,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 </p>
 <p align="center">
-<a href="https://github.com/tharika26/Portfolio_"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project1-dark.svg"><img src="profile/cards/project1-light.svg" width="49%" alt="Portfolio_"></picture></a>
-<a href="https://github.com/tharika26/Image_Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project2-dark.svg"><img src="profile/cards/project2-light.svg" width="49%" alt="Image_Studio"></picture></a>
-<a href="https://github.com/tharika26/RAG-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project3-dark.svg"><img src="profile/cards/project3-light.svg" width="49%" alt="RAG-Studio"></picture></a>
-<a href="https://github.com/tharika26/hotel-booking-master"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project4-dark.svg"><img src="profile/cards/project4-light.svg" width="49%" alt="hotel-booking-master"></picture></a>
+<a href="https://github.com/tharika26/Anaithum_Kavidhai"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project1-dark.svg"><img src="profile/cards/project1-light.svg" width="49%" alt="Anaithum_Kavidhai"></picture></a>
+<a href="https://github.com/tharika26/Portfolio_"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project2-dark.svg"><img src="profile/cards/project2-light.svg" width="49%" alt="Portfolio_"></picture></a>
+<a href="https://github.com/tharika26/Image_Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project3-dark.svg"><img src="profile/cards/project3-light.svg" width="49%" alt="Image_Studio"></picture></a>
+<a href="https://github.com/tharika26/RAG-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project4-dark.svg"><img src="profile/cards/project4-light.svg" width="49%" alt="RAG-Studio"></picture></a>
 </p>
 <p align="center">
 <a href="https://github.com/tharika26"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="github"></picture></a>
